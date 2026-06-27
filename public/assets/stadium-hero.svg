@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Night football stadium under floodlights">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#08111f"/><stop offset="0.55" stop-color="#14263b"/><stop offset="1" stop-color="#21433b"/></linearGradient>
+    <linearGradient id="pitch" x1="0" x2="1"><stop stop-color="#0e7c4b"/><stop offset="0.5" stop-color="#42a45f"/><stop offset="1" stop-color="#176f49"/></linearGradient>
+    <radialGradient id="light" cx="50%" cy="0" r="60%"><stop stop-color="#f8fafc" stop-opacity="0.9"/><stop offset="0.35" stop-color="#f8fafc" stop-opacity="0.18"/><stop offset="1" stop-color="#f8fafc" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <ellipse cx="800" cy="660" rx="760" ry="270" fill="#111827" opacity="0.62"/>
+  <path d="M70 560 C350 390 1240 390 1530 560 L1450 690 C1130 580 470 580 150 690 Z" fill="#1f2937"/>
+  <path d="M150 590 C430 475 1160 475 1450 590" fill="none" stroke="#f43f5e" stroke-width="16" opacity="0.8"/>
+  <path d="M190 620 C480 520 1120 520 1410 620" fill="none" stroke="#facc15" stroke-width="12" opacity="0.78"/>
+  <path d="M250 650 C520 585 1080 585 1350 650" fill="none" stroke="#38bdf8" stroke-width="10" opacity="0.72"/>
+  <polygon points="210,760 1390,760 1180,545 420,545" fill="url(#pitch)"/>
+  <path d="M420 545 L210 760 M1180 545 L1390 760 M800 545 L800 760" stroke="#eaffef" stroke-width="4" opacity="0.85"/>
+  <ellipse cx="800" cy="650" rx="100" ry="42" fill="none" stroke="#eaffef" stroke-width="4" opacity="0.85"/>
+  <rect x="580" y="572" width="440" height="120" fill="none" stroke="#eaffef" stroke-width="4" opacity="0.75"/>
+  <rect x="40" y="0" width="520" height="540" fill="url(#light)" opacity="0.75"/>
+  <rect x="1040" y="0" width="520" height="540" fill="url(#light)" opacity="0.62"/>
+  <g opacity="0.65">
+    <circle cx="170" cy="280" r="7" fill="#fff"/><circle cx="225" cy="255" r="5" fill="#fde68a"/><circle cx="1330" cy="250" r="6" fill="#fff"/><circle cx="1390" cy="285" r="5" fill="#bae6fd"/>
+    <circle cx="600" cy="438" r="4" fill="#fda4af"/><circle cx="940" cy="430" r="4" fill="#93c5fd"/><circle cx="760" cy="420" r="4" fill="#fde68a"/>
+  </g>
+</svg>

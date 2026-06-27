@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2026 World Cup Match Hub</title>
+    <meta name="description" content="A one-page 2026 FIFA World Cup hub with fixtures, tables, calendar, team notes, venues, and games to watch." />
+    <link rel="preload" as="image" href="/assets/stadium-hero.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="World Cup Match Hub home">
+        <span class="brand-mark" aria-hidden="true">26</span>
+        <span>World Cup Hub</span>
+      </a>
+      <nav>
+        <a href="#fixtures">Matches</a>
+        <a href="#tables">Tables</a>
+        <a href="#calendar">Calendar</a>
+        <a href="#teams">Teams</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero-overlay">
+          <p class="eyebrow" id="dataStatus">Loading tournament feed</p>
+          <h1>2026 FIFA World Cup match command center</h1>
+          <p class="hero-copy">Fixtures, group tables, knockout dates, team stories, and the matches worth clearing your calendar for.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#fixtures">View matches</a>
+            <a class="secondary-action" href="#tables">Check tables</a>
+          </div>
+        </div>
+        <aside class="next-panel" aria-labelledby="nextKickoffTitle">
+          <p class="panel-label">Next kickoff</p>
+          <h2 id="nextKickoffTitle">Finding match</h2>
+          <div class="countdown" id="countdown" aria-live="polite">--</div>
+          <div id="heroMatches" class="hero-matches"></div>
+        </aside>
+      </section>
+
+      <section class="summary-strip" aria-label="Tournament summary">
+        <div><strong id="teamCount">48</strong><span>Teams</span></div>
+        <div><strong id="groupCount">12</strong><span>Groups</span></div>
+        <div><strong id="matchCount">0</strong><span>Tracked fixtures</span></div>
+        <div><strong id="watchCount">0</strong><span>Games to watch</span></div>
+      </section>
+
+      <section class="section-shell" id="fixtures">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Upcoming matches</p>
+            <h2>Fixtures by date, group, team, venue, and importance</h2>
+          </div>
+          <p id="feedNotice" class="notice" role="status"></p>
+        </div>
+        <div class="toolbar" aria-label="Match filters">
+          <label>Date<select id="dateFilter"></select></label>
+          <label>Group<select id="groupFilter"></select></label>
+          <label>Team<select id="teamFilter"></select></label>
+          <label>Venue<select id="venueFilter"></select></label>
+          <label>Importance<select id="importanceFilter"></select></label>
+          <label>Timezone<select id="timezoneSelect"></select></label>
+          <button id="favoritesOnly" class="toggle-button" type="button" aria-pressed="false">Favorites</button>
+          <button id="clearFilters" class="ghost-button" type="button">Reset</button>
+        </div>
+        <div id="fixturesGrid" class="fixture-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section-shell" id="tables">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Current tables</p>
+            <h2>Group standings and qualification shape</h2>
+          </div>
+          <p class="notice">Top two qualify automatically. The best third-place teams stay alive.</p>
+        </div>
+        <div id="groupTabs" class="tabs" role="tablist" aria-label="Groups"></div>
+        <div id="standingsPanel"></div>
+      </section>
+
+      <section class="two-column" id="calendar">
+        <div class="section-shell">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Calendar</p>
+              <h2>Key tournament dates</h2>
+            </div>
+          </div>
+          <ol id="calendarList" class="timeline"></ol>
+        </div>
+        <div class="section-shell">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow">Games to watch</p>
+              <h2>High-leverage fixtures</h2>
+            </div>
+          </div>
+          <div id="watchList" class="watch-list"></div>
+        </div>
+      </section>
+
+      <section class="section-shell" id="bracket">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Knockout path</p>
+            <h2>Bracket preview</h2>
+          </div>
+          <p class="notice">Slots update once qualified teams are known.</p>
+        </div>
+        <div id="bracketGrid" class="bracket-grid"></div>
+      </section>
+
+      <section class="section-shell" id="teams">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Team spotlight</p>
+            <h2>Stories, styles, and quick tidbits</h2>
+          </div>
+          <label class="search-label">Search teams<input id="teamSearch" type="search" placeholder="Country or group" /></label>
+        </div>
+        <div id="teamGrid" class="team-grid"></div>
+      </section>
+
+      <section class="section-shell" id="venues">
+        <div class="section-heading compact">
+          <div>
+            <p class="eyebrow">Venues</p>
+            <h2>Host-city snapshots</h2>
+          </div>
+        </div>
+        <div id="venueGrid" class="venue-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built as a live-ready match hub. Configure <code>API_FOOTBALL_KEY</code> on the server to replace fallback fixtures and tables.</p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

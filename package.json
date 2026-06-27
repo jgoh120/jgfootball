@@ -1,0 +1,12 @@
+{
+  "name": "world-cup-2026-match-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-page 2026 FIFA World Cup match hub with a protected API proxy shape and curated fallback data.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check api/worldcup.js && node --check lib/worldcup-data.js"
+  }
+}
